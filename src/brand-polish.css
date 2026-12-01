@@ -3114,3 +3114,15 @@ body {
  .phone.onboard { padding-left:14px;padding-right:14px; }
  .phone.onboard .multi button { padding:12px 8px;font-size:10px; }
 }
+.phone.signup .auth-email-error {
+  margin:10px 0;padding:11px 12px;border:1px solid #e7a84e70;border-radius:12px;
+  background:#2a1e0d;color:#ffe0a3!important;font-size:12px;line-height:1.5;
+}
+.phone.signup .auth-existing-login:disabled { opacity:.6; }
+
+/* User-created exercises inside the workout builder */
+.add-custom-exercise-toggle{width:100%;min-height:48px;margin:0 0 10px;border:1px dashed #b7ff00;border-radius:14px;background:#0c140a;color:#c8ff36;font-weight:800;font-size:14px}
+.add-custom-exercise-form{display:grid;gap:11px;margin:0 0 14px;padding:14px;border:1px solid #536c3d;border-radius:15px;background:#101810}
+.add-custom-exercise-form>div{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.add-custom-exercise-form label{display:grid;gap:6px;color:#dbe5d4;font-size:12px;font-weight:700}
+.add-custom-exercise-form input,.add-custom-exercise-form select{width:100%;min-width:0;min-height:42px;padding:9px 10px;border:1px solid #526348;border-radius:10px;background:#0a1009;color:#fff;font:inherit}
